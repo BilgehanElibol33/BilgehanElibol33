@@ -1,14 +1,14 @@
 # Bilgehan Elibol (`AS1M`)
 
-**AI Systems Architect · Sovereign Automation & Local-First Intelligence Builder**
+**Management Information Systems (MIS) Specialist · Systems Thinking & AI Ecosystem Orchestration**
 
-> *"LLMs handle reasoning; deterministic code handles generation, enforcement, and verification."*
+> *"Don't build tools that look smart — build systems that run themselves, prove their own work, and never let you fool yourself."*
 
 ---
 
-### What I Build
+### About Me
 
-I design and build **local-first, zero-trust AI engineering ecosystems** — systems where autonomous agents operate under strict deterministic contracts, verifiable provenance, and human-in-the-loop governance rather than blind trust.
+I am a **Management Information Systems (Yönetim Bilişim Sistemleri)** specialist working at the intersection of **real-world operations, decision architecture, and autonomous AI systems**. Instead of chasing hype or isolated scripts, I design connected, **local-first ecosystems** where AI agents handle research, monitoring, and routine execution under strict governance — surfacing only verified evidence and real decisions.
 
 | Pillar | Focus Areas |
 | :--- | :--- |
