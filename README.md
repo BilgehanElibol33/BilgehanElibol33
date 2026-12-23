@@ -1,37 +1,40 @@
-# Bilgehan Elibol (`AS1M`)
+# Asım Bilgehan Elibol · `AS1M`
 
-**Management Information Systems (MIS) Specialist · Systems Thinking & AI Ecosystem Orchestration**
+**AI Systems Architect & Sovereign Ecosystem Builder**
 
-> *"Don't build tools that look smart — build systems that run themselves, prove their own work, and never let you fool yourself."*
+> *"Named for sovereign wisdom, built to be `AS1M` — systems that run themselves, prove their own work, and never let you fool yourself."*
 
 ---
 
 ### About Me
 
-I am a **Management Information Systems (Yönetim Bilişim Sistemleri)** specialist working at the intersection of **real-world operations, decision architecture, and autonomous AI systems**. Instead of chasing hype or isolated scripts, I design connected, **local-first ecosystems** where AI agents handle research, monitoring, and routine execution under strict governance — surfacing only verified evidence and real decisions.
+Rooted in **Management Information Systems (MIS)**, I work at the intersection of **real-world operations, decision architecture, and autonomous AI ecosystems**.
 
-| Pillar | Focus Areas |
+I don't build isolated demos or chase hype. I architect connected, **local-first systems** where specialized AI agents handle deep research, continuous auditing, and routine execution under deterministic contracts — surfacing only verified evidence and real human decisions.
+
+---
+
+### Active Domains & Architecture Pillars
+
+| Domain | What I Engineer |
 | :--- | :--- |
-| **Deterministic AI Governance** | Manifest-driven software factories, strict JSON-Schema quality gates, cross-platform portability guards, and multi-IDE agent rule compilers (`AGENTS.md` → `CLAUDE` / `GEMINI` / `Cursor` / `Copilot`). |
-| **Sovereign Local-First Memory** | Obsidian-native Markdown + SQLite (`WAL` / `FTS5`) cognitive knowledge graphs, multi-zone privacy isolation (`Z0`–`Z3`), provenance-sealed retrieval, and bounded Model Context Protocol (`MCP`) servers. |
-| **Zero-Trust Code & Security Auditing** | Read-only static/AST triage engines, quota-aware multi-provider LLM routers with circuit breakers, cross-repo contract drift detection, SARIF 2.1.0 reporting, and static/symbolic binary analysis. |
-| **Research & Evidence Intelligence** | High-throughput open-source repository X-Ray, academic literature synthesis, citation verification (`cite-check`), and anti-stub provenance auditing. |
-| **Edge, Audio DSP & Automation** | Local-first hospitality Edge OS (3D spatial digital twins + sensor fusion), real-time C++20/JUCE audio plugins, and resilient browser/workflow automation. |
+| **Deterministic AI Governance** | Manifest-driven software factories, strict JSON-Schema quality gates, cross-platform portability guards, and single-source multi-IDE agent rule compilers. |
+| **Sovereign Local-First Memory** | Obsidian-native Markdown + SQLite (`WAL` / `FTS5`) cognitive knowledge graphs, multi-zone privacy isolation, provenance-sealed retrieval, and bounded Model Context Protocol (`MCP`) servers. |
+| **Autonomous Code & Security Triage** | Zero-dependency read-only static/AST auditors, quota-aware multi-provider LLM routers with circuit breakers, cross-repo contract drift detection, SARIF 2.1.0 pipelines, and static/symbolic binary analysis. |
+| **OSINT & Evidence Intelligence** | High-throughput open-source repository X-Ray, academic literature synthesis, page-cited verification (`cite-check`), and anti-stub provenance auditing. |
+| **Applied Edge, Audio DSP & Automation** | Local-first hospitality Edge OS (3D spatial digital twins + sensor fusion), real-time C++20 audio DSP plugins, and resilient autonomous workflow systems. |
 
 ---
 
-### Core Engineering Stack
+### Operating Principles
 
-- **Languages:** Python 3.12 (stdlib-first) · C++20 · TypeScript · PowerShell / Bash · SQL
-- **Data & Retrieval:** SQLite (`WAL`, `FTS5`, BM25 + RRF hybrid search) · Markdown / YAML Vaults · SARIF 2.1.0
-- **AI & Agent Infrastructure:** Model Context Protocol (`MCP`) · NVIDIA NIM · Local LLMs (Ollama / MLX) · Deterministic Eval Harnesses
-- **Platforms & Quality:** Windows / macOS / Linux CI · Ruff · Pytest · Archon Quality Gates · Zero-PII & Fail-Closed Security
+1. **Zero-Trust Verification:** Never trust unverified output — every claim must be backed by deterministic tests, hashes, or exact source spans.
+2. **Local-First Sovereignty:** Knowledge, evidence, and operational memory belong on local storage under your own rules — never trapped inside platform algorithms.
+3. **Fail-Closed by Default:** Exhausted quotas, broken schemas, or missing keys halt cleanly; never fabricate stubs or silently degrade security.
+4. **Minimalism Over Bloat:** Favor zero-dependency standard libraries and modular, ceiling-enforced architectures over fragile framework stacks.
 
 ---
 
-### Engineering Principles
+### Stack
 
-1. **Zero-Trust Verification:** Never trust unverified claims — every output must be backed by deterministic tests, hashes, or source spans.
-2. **Local-First Sovereignty:** Personal knowledge, evidence libraries, and operational state belong on local storage under user control.
-3. **Fail-Closed by Default:** Missing keys, broken schemas, or exhausted model pools stop cleanly — never fabricate stubs or silently degrade security.
-4. **Minimalism Over Bloat:** Prefer zero-dependency standard libraries and modular, ceiling-enforced architectures over fragile framework stacks.
+`Python 3.12` · `C++20` · `TypeScript` · `SQLite (WAL / FTS5)` · `MCP` · `SARIF 2.1.0` · `Obsidian` · `Local & Cloud LLMs` · `Windows / macOS / Linux CI`
