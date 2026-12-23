@@ -1,8 +1,8 @@
-# Asım Bilgehan Elibol · `AS1M`
+# AS1M
 
-**AI Systems Architect & Sovereign Ecosystem Builder**
+**AI Systems Engineer · Automation & Solutions Builder · AI Governance**
 
-> *"Named for sovereign wisdom, built to be `AS1M` — systems that run themselves, prove their own work, and never let you fool yourself."*
+> *"The hardest thing to govern is not code — it is the illusion that you already understand it. I build systems that remember, verify, and keep watch when I don't."*
 
 ---
 
