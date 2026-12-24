@@ -1,12 +1,17 @@
-# AS1M
+<div align="center">
+  <img src="./assets/header.svg" alt="AS1M — AI Systems Engineer · Automation & Solutions Builder · AI Governance" width="100%" />
+  <br /><br />
+  <em>"Building things that can exist without me — while learning what it means to exist without needing them to justify me."</em>
+</div>
 
-**AI Systems Engineer · Automation & Solutions Builder · AI Governance**
-
-> *"Building things that can exist without me — while learning what it means to exist without needing them to justify me."*
+<br />
 
 ---
 
 ## On building, belonging, and becoming
+<sub><em>A personal manifesto</em></sub>
+
+<br />
 
 The hardest thing to govern is not code, but the illusion of understanding it. I build systems that remember what I forget, verify what I question, and keep watch in my absence — not because I believe everything can be engineered away, but because I refuse to look away from what cannot.
 
@@ -22,15 +27,22 @@ Machines can remember without longing, verify without understanding, and keep wa
 
 I am less interested in mastering the world than in overcoming the self that needs to master it. Perhaps that is the only architecture that truly matters: not a system that makes me invulnerable, but a self capable of facing what it cannot control without turning away.
 
-I can teach a machine to survive my absence.
+<br />
 
-**I am still learning how to inhabit my presence.**
+<div align="center">
+  <em>I can teach a machine to survive my absence.</em><br />
+  <strong>I am still learning how to inhabit my presence.</strong>
+</div>
+
+<br />
 
 ---
 
 ### About
 
 Rooted in **Management Information Systems (MIS)**, I work at the intersection of **real-world operations, decision architecture, and autonomous AI systems** — building connected, local-first ecosystems where agents handle deep research, auditing, and routine execution under deterministic contracts.
+
+---
 
 ### Active Domains & Architecture Pillars
 
@@ -42,13 +54,27 @@ Rooted in **Management Information Systems (MIS)**, I work at the intersection o
 | **OSINT & Evidence Intelligence** | High-throughput open-source repository X-Ray, academic literature synthesis, page-cited verification (`cite-check`), and anti-stub provenance auditing. |
 | **Applied Edge, Audio DSP & Automation** | Local-first hospitality Edge OS (3D spatial digital twins + sensor fusion), real-time C++20 audio DSP plugins, and resilient autonomous workflow systems. |
 
+---
+
 ### Operating Principles
 
-1. **Zero-Trust Verification:** Never trust unverified output — every claim must be backed by deterministic tests, hashes, or exact source spans.
-2. **Local-First Sovereignty:** Knowledge, evidence, and operational memory belong on local storage under your own rules — never trapped inside platform algorithms.
-3. **Fail-Closed by Default:** Exhausted quotas, broken schemas, or missing keys halt cleanly; never fabricate stubs or silently degrade security.
-4. **Minimalism Over Bloat:** Favor zero-dependency standard libraries and modular, ceiling-enforced architectures over fragile framework stacks.
+> **01 · Zero-Trust Verification** — Never trust unverified output; every claim must be backed by deterministic tests, hashes, or exact source spans.<br />
+> **02 · Local-First Sovereignty** — Knowledge, evidence, and operational memory belong on local storage under your own rules.<br />
+> **03 · Fail-Closed by Default** — Exhausted quotas, broken schemas, or missing keys halt cleanly; never fabricate stubs or silently degrade security.<br />
+> **04 · Minimalism Over Bloat** — Favor zero-dependency standard libraries and modular, ceiling-enforced architectures over fragile framework stacks.
+
+---
 
 ### Stack
 
-`Python 3.12` · `C++20` · `TypeScript` · `SQLite (WAL / FTS5)` · `MCP` · `SARIF 2.1.0` · `Obsidian` · `Local & Cloud LLMs` · `Windows / macOS / Linux CI`
+<p align="left">
+  <img src="https://img.shields.io/badge/Python_3.12-0d1117?style=flat-square&logo=python&logoColor=10b981" alt="Python 3.12" />
+  <img src="https://img.shields.io/badge/C++20-0d1117?style=flat-square&logo=cplusplus&logoColor=10b981" alt="C++20" />
+  <img src="https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&logo=typescript&logoColor=10b981" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/SQLite_WAL_/_FTS5-0d1117?style=flat-square&logo=sqlite&logoColor=10b981" alt="SQLite" />
+  <img src="https://img.shields.io/badge/MCP-0d1117?style=flat-square&logo=anthropic&logoColor=10b981" alt="MCP" />
+  <img src="https://img.shields.io/badge/SARIF_2.1.0-0d1117?style=flat-square&logo=githubactions&logoColor=10b981" alt="SARIF 2.1.0" />
+  <img src="https://img.shields.io/badge/Obsidian-0d1117?style=flat-square&logo=obsidian&logoColor=10b981" alt="Obsidian" />
+  <img src="https://img.shields.io/badge/Local_&_Cloud_LLMs-0d1117?style=flat-square&logo=nvidia&logoColor=10b981" alt="LLMs" />
+  <img src="https://img.shields.io/badge/Win_/_macOS_/_Linux_CI-0d1117?style=flat-square&logo=github&logoColor=10b981" alt="Cross-Platform CI" />
+</p>
