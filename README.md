@@ -1,6 +1,8 @@
 <div align="center">
-  <img src="./assets/header.svg" alt="AS1M — AI Systems Engineer · Automation & Solutions Builder · AI Governance" width="100%" />
+  <img src="./assets/banner.jpg" alt="AS1M — Building what remembers. Verifying what remains." width="100%" />
   <br /><br />
+  <strong>AI Systems Engineer · Automation &amp; Solutions Builder · AI Governance</strong>
+  <br />
   <em>"Building things that can exist without me — while learning what it means to exist without needing them to justify me."</em>
 </div>
 
@@ -9,9 +11,6 @@
 ---
 
 ## On building, belonging, and becoming
-<sub><em>A personal manifesto</em></sub>
-
-<br />
 
 The hardest thing to govern is not code, but the illusion of understanding it. I build systems that remember what I forget, verify what I question, and keep watch in my absence — not because I believe everything can be engineered away, but because I refuse to look away from what cannot.
 
