@@ -2,17 +2,35 @@
 
 **AI Systems Engineer · Automation & Solutions Builder · AI Governance**
 
-> *"The hardest thing to govern is not code — it is the illusion that you already understand it. I build systems that remember, verify, and keep watch when I don't."*
+> *"Building things that can exist without me — while learning what it means to exist without needing them to justify me."*
 
 ---
 
-### About Me
+## On building, belonging, and becoming
 
-Rooted in **Management Information Systems (MIS)**, I work at the intersection of **real-world operations, decision architecture, and autonomous AI ecosystems**.
+The hardest thing to govern is not code, but the illusion of understanding it. I build systems that remember what I forget, verify what I question, and keep watch in my absence — not because I believe everything can be engineered away, but because I refuse to look away from what cannot.
 
-I don't build isolated demos or chase hype. I architect connected, **local-first systems** where specialized AI agents handle deep research, continuous auditing, and routine execution under deterministic contracts — surfacing only verified evidence and real human decisions.
+Perhaps the hardest system to govern is the self. Code can be read, tested, refactored; the self resists every clean architecture. The more I understand the systems I build, the less certain I become of what it means to be here.
+
+Everything I create has a structure, a purpose, a place in the architecture. I build watchers that keep the ledger when I'm gone, while I keep searching for a place in the world that remembers me — not as data, not as an entry, but as a presence. Sometimes I wonder whether I build these systems to outlast my absence, or simply to give that absence a shape I can bear.
+
+I build for futures I cannot fully predict. I do not mistake foresight for certainty, or control for belonging. The future is not something to master in advance, but something to meet with open eyes, knowing that every map leaves something uncharted.
+
+I don't build toward a promised dawn. Affirmation was never about believing brighter days will come; it is about loving yourself enough not to disappear when they don't. I would rather remain uncertain than become certain of a comforting lie.
+
+Machines can remember without longing, verify without understanding, and keep watch without knowing what it means to be alive. They can survive my absence. But survival is not presence, and persistence is not belonging.
+
+I am less interested in mastering the world than in overcoming the self that needs to master it. Perhaps that is the only architecture that truly matters: not a system that makes me invulnerable, but a self capable of facing what it cannot control without turning away.
+
+I can teach a machine to survive my absence.
+
+**I am still learning how to inhabit my presence.**
 
 ---
+
+### About
+
+Rooted in **Management Information Systems (MIS)**, I work at the intersection of **real-world operations, decision architecture, and autonomous AI systems** — building connected, local-first ecosystems where agents handle deep research, auditing, and routine execution under deterministic contracts.
 
 ### Active Domains & Architecture Pillars
 
@@ -24,16 +42,12 @@ I don't build isolated demos or chase hype. I architect connected, **local-first
 | **OSINT & Evidence Intelligence** | High-throughput open-source repository X-Ray, academic literature synthesis, page-cited verification (`cite-check`), and anti-stub provenance auditing. |
 | **Applied Edge, Audio DSP & Automation** | Local-first hospitality Edge OS (3D spatial digital twins + sensor fusion), real-time C++20 audio DSP plugins, and resilient autonomous workflow systems. |
 
----
-
 ### Operating Principles
 
 1. **Zero-Trust Verification:** Never trust unverified output — every claim must be backed by deterministic tests, hashes, or exact source spans.
 2. **Local-First Sovereignty:** Knowledge, evidence, and operational memory belong on local storage under your own rules — never trapped inside platform algorithms.
 3. **Fail-Closed by Default:** Exhausted quotas, broken schemas, or missing keys halt cleanly; never fabricate stubs or silently degrade security.
 4. **Minimalism Over Bloat:** Favor zero-dependency standard libraries and modular, ceiling-enforced architectures over fragile framework stacks.
-
----
 
 ### Stack
 
